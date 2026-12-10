@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>신호와 운동으로 설명하는 이송기 · 전자 기계 이론</title><link rel="stylesheet" href="module-classroom.css"><script src="module-classroom.js" defer></script></head>
+<body><main><header><a href="index.html">전자 기계 이론 홈</a><p>전자 기계 이론 · 집중 수업 7~8차시 · 학기 편성 12~17주</p>
+<h1>신호와 운동으로 설명하는 이송기</h1><p>이송기의 시작·이동·정지를 신호와 실제 운동 두 줄로 설명하고, 출력 표시와 상자의 움직임이 다를 때 다음에 관찰할 위치를 짚으세요.</p><nav aria-label="수업 자료"><a href="#slides">설명 슬라이드</a><a href="#worksheet">인쇄 학습지</a><a href="#assignment">파일 과제</a></nav></header>
+<section id="slides"><h2>설명 슬라이드</h2>
+<article class="slide"><small>7차시 · 12~13주</small><h3>두 종류의 화살표</h3><p>입구 감지기에서 제어기·출력·구동부로 가는 신호와, 모터축에서 커플링·롤러·벨트로 이어지는 운동을 구분합니다. 출력 명령과 축 회전을 같은 시간의 관찰 기록에서 대조하세요.</p><p><b>모터축이 돈다는 기록은 어느 경로의 증거인가요?</b></p></article>
+<article class="slide" hidden><small>7차시 · 14주</small><h3>처음 일치하지 않는 구간 찾기</h3><p>동력의 전달 순서대로 관찰한 사실을 배열하세요. 앞 부품은 움직이고 다음 부품은 멈춰 있다면 그 두 위치 사이에서 확인할 질문을 만들 수 있습니다.</p><p><b>출력 표시만으로 어느 부품이 고장인지 정할 수 있을까요?</b></p></article>
+<article class="slide" hidden><small>8차시 · 15~16주</small><h3>짝이 그릴 수 있게 설명하기</h3><p>시작, 이송, 정지의 세 장면마다 신호 하나와 실제 움직임 하나를 짝지으세요. 중간 전달 요소를 빠뜨렸다면 앞뒤 부품 이름을 넣어 연결을 복원합니다.</p><p><b>짝이 “롤러가 왜 도나요?”라고 물으면 어느 두 부품을 설명에 추가할까요?</b></p></article>
+<article class="slide" hidden><small>8차시 · 17주</small><h3>다른 모형으로 설명 옮기기</h3><p>구동부가 바뀌면 신호 입력과 출력 이름을 먼저 확인하고, 동력 전달 요소가 달라진 부분만 새 모형에 맞춰 그립니다. 짝이 이 설명대로 별도의 두 화살표를 그릴 수 있는지 확인하세요.</p><p><b>커플링 대신 여러 부품을 거친다면 운동 경로의 어느 자리를 바꿔야 할까요?</b></p></article>
+<div class="controls"><button id="prev" type="button">이전 장</button><output id="position" aria-live="polite"></output><button id="next" type="button">다음 장</button></div></section>
+<section id="worksheet"><h2>신호와 운동으로 설명하는 이송기 학습지</h2><p class="paper">전자 기계 이론 7~8차시 · 12~17주　반 ______　번호 ______　이름 ____________</p>
+<div class="model"><b>교사 시연 · 이송기 T-4</b><svg viewBox="0 0 480 110" role="img" aria-labelledby="figt figd"><title id="figt">이송기 T-4 옆면과 구동부</title><desc id="figd">입구 센서 왼쪽, 도착 센서 오른쪽, 가운데 벨트. 모터축과 구동 롤러는 커플링으로 연결된다.</desc><g fill="none" stroke="#284855" stroke-width="3"><rect x="125" y="45" width="302" height="40" rx="20"/><circle cx="146" cy="65" r="14"/><circle cx="406" cy="65" r="14"/><path d="M70 65h60M155 39v-13M380 39v-13"/><rect x="10" y="51" width="60" height="27"/><rect x="88" y="56" width="25" height="18"/><rect x="220" y="27" width="38" height="17"/></g><g fill="#153b4d" font-size="14"><text x="16" y="102">모터</text><text x="74" y="102">커플링</text><text x="135" y="18">입구 S1</text><text x="350" y="18">도착 S2</text><text x="150" y="102">구동 롤러</text><text x="265" y="62">벨트</text></g></svg><p>제어기는 S1 입력으로 구동 출력 Q를 켜고 S2 입력으로 Q를 끕니다. 전원 연결·조작은 교사 시연 기록으로만 살핍니다.</p></div><div class="evidence-options" role="group" aria-label="사례 카드"><button type="button" aria-controls="card1">세 장면</button><button type="button" aria-controls="card2">불일치</button><button type="button" aria-controls="card3">다른 모형</button></div>
+<div class="evidence" id="card1"><b>① 정상 T-4 시연</b><p>0초 S1 감지·Q 켜짐, 모터축 회전 시작. 1초 Q 켜짐, 롤러와 벨트가 움직여 상자가 이동. 3초 S2 감지·Q 꺼짐, 잠시 뒤 축과 벨트 정지.</p></div>
+<div class="evidence" id="card2"><b>② T-4 비교 시연</b><p>Q 켜짐, 모터축 회전, 구동 롤러와 벨트는 정지. 커플링의 모터 쪽과 롤러 쪽 표시는 영상 밖입니다. 짝은 “출력이 켜지면 상자가 간다”라고 적었습니다.</p></div>
+<div class="evidence" id="card3"><b>③ 이송기 T-5</b><p>S1·S2·Q는 T-4와 같습니다. 모터축과 롤러가 떨어져 두 축 사이에 구동 풀리, 전달 벨트, 종동 풀리를 넣었습니다. 제품을 싣는 이송 벨트는 구동 롤러 위를 지납니다.</p></div>
+<div class="task-row"><b>1. T-4의 두 경로</b><p>신호 화살표와 운동 화살표를 두 줄로 적고 커플링과 구동 롤러 위치를 포함하세요.</p><div class="write"></div><div class="write"></div></div>
+<div class="task-row"><b>2. 시작·이송·정지 대응</b><p>정상 세 시각의 신호와 관찰된 운동을 순서대로 짝지으세요.</p><div class="write"></div><div class="write"></div></div>
+<div class="task-row"><b>3. 불일치와 다음 관찰</b><p>비교 시연의 마지막 회전 위치·첫 정지 위치와 교사 시연에서 추가 관찰할 곳을 적으세요.</p><div class="write"></div><div class="write"></div></div>
+<div class="task-row"><b>4. 짝의 설명 수정</b><p>출력만 본 짝의 문장을 고치고 상자 이송까지 필요한 전달 요소를 적으세요.</p><div class="write"></div><div class="write"></div></div>
+<div class="task-row"><b>5. T-5 재현 설명</b><p>같은 신호 경로와 달라진 운동 경로를 짝이 그릴 수 있게 쓰고 두 벨트의 역할을 구별하세요.</p><div class="write"></div><div class="write"></div></div>
+<button id="print" type="button">빈 학습지 A4 인쇄</button></section>
+<section id="assignment"><h2>개인 파일 과제 · 신호와 운동으로 설명하는 이송기</h2><a href="#worksheet">사례 카드 다시 보기</a>
+<form id="answer" data-tool="motionproof" data-task="전자 기계 이론 7~8차시 · 신호와 운동으로 설명하는 이송기"><div class="identity"><label>반<input name="cls" maxlength="40" required></label><label>번호<input name="num" maxlength="20" required></label><label>이름<input name="student" maxlength="40" required></label></div>
+<label>T-4의 두 경로<textarea name="part1" placeholder="신호 화살표와 운동 화살표를 두 줄로 적고 커플링과 구동 롤러 위치를 포함하세요." maxlength="600" required></textarea></label>
+<label>시작·이송·정지 대응<textarea name="part2" placeholder="정상 세 시각의 신호와 관찰된 운동을 순서대로 짝지으세요." maxlength="600" required></textarea></label>
+<label>불일치와 다음 관찰<textarea name="part3" placeholder="비교 시연의 마지막 회전 위치·첫 정지 위치와 교사 시연에서 추가 관찰할 곳을 적으세요." maxlength="600" required></textarea></label>
+<label>짝의 설명 수정<textarea name="part4" placeholder="출력만 본 짝의 문장을 고치고 상자 이송까지 필요한 전달 요소를 적으세요." maxlength="600" required></textarea></label>
+<label>T-5 재현 설명<textarea name="part5" placeholder="같은 신호 경로와 달라진 운동 경로를 짝이 그릴 수 있게 쓰고 두 벨트의 역할을 구별하세요." maxlength="600" required></textarea></label>
+<button class="primary" type="submit">답안 파일 내려받기</button><p role="status" id="status"></p><p>내려받은 파일을 선생님이 안내한 곳에 제출하세요.</p></form>
+<div class="module-nav"><a href="drive-select.html">앞 4~6차시 · 전달 요소 선택</a></div></section></main></body></html>
