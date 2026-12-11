@@ -1,7 +1,7 @@
 'use strict';
 /* 주차 설명·시범 장과 주차 확인 연습을 수업 화면에 잇는다. em-weeks.js 다음, module-classroom.js(defer) 보다 먼저 실행된다.
    - 기존 장(「2차시 · 3~4주」) 뒤에 그 주들의 설명 장(없던 것만)과 시범 장(그 주 유인물의 받는 자료 + 예제)을 끼운다.
-   - 기존 범위 장의 머리표는 「2차시 · 3주(다음 주까지)」로 바꿔 이동 띠의 ?w=N 이 그 주 첫 장을 찾게 한다.
+   - 기존 장의 머리표는 「3주(다음 주까지) · 2차시」처럼 주를 앞으로 옮겨 바꿔 이동 띠의 ?w=N 이 그 주 첫 장을 찾게 한다.
    - #practice 에 주마다 두 문항. 한 번 고르면 바로 채점하고 다시 고를 수 없다.
    - 슬라이드 아래에 지금 보는 주의 유인물·연습·보충지·파일 과제 단추. */
 (() => {
@@ -38,7 +38,10 @@
     const sm = s.querySelector('small'); if (!sm) return;
     const r = range(sm.textContent); if (!r) return;
     s.dataset.week = r[0];
-    if (r[1] > r[0]) sm.textContent = sm.textContent.replace(/(\d+)\s*~\s*\d+\s*주/, '$1주(다음 주까지)');
+    /* 「3차시 · 3~4주」 → 「3주(다음 주까지) · 3차시」: 주를 앞에 두어 새 장(「4주 · 설명」)과 같은 꼴로 */
+    const wk = r[1] > r[0] ? r[0] + '주(다음 주까지)' : r[0] + '주';
+    const rest = sm.textContent.replace(/\s*·?\s*\d+\s*(?:~\s*\d+\s*)?주\s*·?\s*/, ' ').trim();
+    sm.textContent = rest ? wk + ' · ' + rest : wk;
     let at = s;
     for (let w = Math.max(r[0], a); w <= Math.min(r[1], b); w++) {
       if (w > r[0] && W.extra[w]) { const e = mk(w, 'extra', W.extra[w]); at.after(e); at = e; }
