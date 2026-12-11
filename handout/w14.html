@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>14주 유인물 · 동작 불일치 관찰 메모 · 전자 기계 이론</title>
+<link rel="stylesheet" href="https://hongyul67-cpu.github.io/links/handout.css">
+<style>.hd .hd-page>.hd-foot{margin-top:auto}.hd .hd-page>section.hd-q:last-of-type{margin-bottom:3mm}.hd td.l{text-align:left}.hd .hd-ex table{margin-bottom:.5mm}.hd .hd-two{align-items:start}.hd td.tall{height:13mm}.hd .hd-ex td,.hd .hd-ex th{background:#fff}.hd table{border-collapse:separate;border-spacing:0;border-top:.3mm solid #555;border-left:.3mm solid #555}.hd th,.hd td{border-width:0 .3mm .3mm 0}</style></head>
+<body class="hd">
+<nav class="hd-bar" aria-label="유인물 이동"><a href="../motion-proof.html?w=14#slides">14주 수업 슬라이드</a><a href="https://hongyul67-cpu.github.io/links-master/semester/electromechanics.html#w14">17주 작업표</a><a href="../motion-proof.html?w=14#practice">시범·연습</a><a href="m3-plus.html">보충지</a><a href="../motion-proof.html#assignment">파일 과제</a><a href="../index.html">과목 홈</a><button type="button" onclick="print()">A4 인쇄</button></nav>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">전자 기계 이론 · 14주(27~28차시) · 유인물 · 모듈 3 「하나의 기계를 신호와 운동으로 설명하기」</p>
+<h1>동작 불일치 관찰 메모</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>오늘 볼 것</b> 슬라이드 14주 「처음 일치하지 않는 구간 찾기」 · 전자칠판 「체인 전동」 · 배우기 Ⅱ-06<br><b>지난주에서 받는 값</b> 4주의 표시법(확인 → · 안 움직임 × · 모름 ?)과 12주의 운동 경로 순서를 함께 씁니다.</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · 이송기 T-7의 전달 순서와 멈춘 기록 세 건 · ○ 움직임 · × 멈춤 · ? 안 보임</p>
+<figure style="width:172mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 700 50" role="img" aria-label="이송기 T-7의 전달 순서: 출력 큐, 모터축, 구동 스프로킷, 체인, 종동 스프로킷, 롤러, 이송 벨트" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="4" y="8" width="70" height="34" rx="3" fill="#fff" stroke="#222" stroke-width="1.8"/><text x="39" y="30" text-anchor="middle" fill="#111">출력 Q</text>
+<path d="M76 25L96 25" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<rect x="98" y="8" width="74" height="34" rx="3" fill="#fff" stroke="#222" stroke-width="1.8"/><text x="135" y="30" text-anchor="middle" fill="#111">모터축</text>
+<path d="M174 25L194 25" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="196" y="8" width="108" height="34" rx="3" fill="#fff" stroke="#222" stroke-width="1.8"/><text x="250" y="30" text-anchor="middle" fill="#111">구동 스프로킷</text>
+<path d="M306 25L326 25" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="328" y="8" width="56" height="34" rx="3" fill="#fff" stroke="#222" stroke-width="1.8"/><text x="356" y="30" text-anchor="middle" fill="#111">체인</text>
+<path d="M386 25L406 25" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="408" y="8" width="108" height="34" rx="3" fill="#fff" stroke="#222" stroke-width="1.8"/><text x="462" y="30" text-anchor="middle" fill="#111">종동 스프로킷</text>
+<path d="M518 25L538 25" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="540" y="8" width="56" height="34" rx="3" fill="#fff" stroke="#222" stroke-width="1.8"/><text x="568" y="30" text-anchor="middle" fill="#111">롤러</text>
+<path d="M598 25L618 25" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="620" y="8" width="76" height="34" rx="3" fill="#fff" stroke="#222" stroke-width="1.8"/><text x="658" y="30" text-anchor="middle" fill="#111">이송 벨트</text></svg></figure><table><thead><tr><th class="c">기록</th><th class="c">Q</th><th class="c">모터축</th><th class="c">구동 스프로킷</th><th class="c">체인</th><th class="c">종동 스프로킷</th><th class="c">롤러</th><th class="c">이송 벨트</th></tr></thead><tbody><tr><td class="c">가</td><td class="c">켜짐</td><td class="c">○</td><td class="c">○</td><td class="c">×</td><td class="c">×</td><td class="c">×</td><td class="c">×</td></tr><tr><td class="c">나</td><td class="c">켜짐</td><td class="c">×</td><td class="c">×</td><td class="c">×</td><td class="c">×</td><td class="c">×</td><td class="c">×</td></tr><tr><td class="c">다</td><td class="c">켜짐</td><td class="c">○</td><td class="c">?</td><td class="c">?</td><td class="c">○</td><td class="c">○</td><td class="c">×</td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">1</span>세 기록에서 이송 벨트는 모두 (움직였다 · 멈췄다). 출력 Q는 모두 (켜져 · 꺼져) 있었다. 알맞은 말에 ○를 하세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">2</span>기록 다에서 보이지 않은 부품 두 개를 쓰세요. (　　　　　　　)와 (　　　　　　　) <em class="hd-kind">빈칸</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">3</span>기록마다 움직임이 처음 끊긴 자리를 표에 굵은 세로선으로 그으세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q hd-ex"><h2><span class="hd-n">4</span>예제 — 자동문: 열림 명령 켜짐, 모터 ○, 벨트 ○, 문 × <em class="hd-kind">풀이를 다 보여 줌</em></h2>
+<table style="width:74%"><colgroup><col style="width:26%"><col style="width:74%"></colgroup><thead><tr><th class="c">볼 것</th><th class="c">찾은 것</th></tr></thead><tbody><tr><td class="c">마지막으로 움직인 곳</td><td class="l">벨트</td></tr><tr><td class="c">처음 멈춘 곳</td><td class="l">문</td></tr><tr><td class="c">다음에 볼 곳</td><td class="l">벨트와 문을 잇는 고리. 둘 사이에서 운동이 끊겼기 때문</td></tr><tr><td class="c">쓰면 안 되는 말</td><td class="l">「모터 고장」. 모터는 돌고 있었다</td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>기록 가를 예제처럼 정리하세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><colgroup><col style="width:24%"><col style="width:22%"><col style="width:54%"></colgroup><thead><tr><th class="c">마지막으로 움직인 곳</th><th class="c">처음 멈춘 곳</th><th class="c">다음에 볼 곳과 까닭</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>기록 나와 다도 정리하세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><colgroup><col style="width:9%"><col style="width:24%"><col style="width:20%"><col style="width:47%"></colgroup><thead><tr><th class="c">기록</th><th class="c">마지막으로 확인된 곳</th><th class="c">처음 멈춘 곳</th><th class="c">다음에 볼 곳과 까닭</th></tr></thead><tbody><tr><td class="c">나</td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr><tr><td class="c">다</td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">7</span>T-4 비교 시연: Q 켜짐, 모터축 회전, 구동 롤러와 벨트 정지. 모터와 롤러 사이의 커플링은 영상 밖입니다. 마지막 회전 위치, 처음 멈춘 위치, 더 관찰할 곳과 까닭을 쓰세요. <em class="hd-kind">혼자 풀기</em></h2>
+<div class="hd-lines"><i></i><i></i><i></i></div></section>
+<section class="hd-q"><h2><span class="hd-n">8</span>맞으면 ○, 틀리면 × 하세요. <em class="hd-kind">확인</em></h2>
+<p><span style="display:inline-block;margin-right:6mm">(　　) 출력이 켜졌는데 벨트가 멈췄다면 모터 고장이 틀림없다.</span> <span style="display:inline-block;margin-right:6mm">(　　) 앞은 돌고 뒤는 멈췄다면 그 사이를 먼저 본다.</span></p></section>
+<footer class="hd-foot"><p><b>파일 과제</b> 7번 답은 파일 과제 3번 「불일치와 다음 관찰」에 씁니다.</p>
+<p><b>다음 주(15주)</b> 정상 동작을 세 장면으로 나누어 짝에게 설명합니다.</p></footer>
+</article>
+</body></html>

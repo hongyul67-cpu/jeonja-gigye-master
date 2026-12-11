@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3주 유인물 · 센서·제어·구동 흐름도 · 전자 기계 이론</title>
+<link rel="stylesheet" href="https://hongyul67-cpu.github.io/links/handout.css">
+<style>.hd .hd-page>.hd-foot{margin-top:auto}.hd .hd-page>section.hd-q:last-of-type{margin-bottom:3mm}.hd td.l{text-align:left}.hd .hd-ex table{margin-bottom:.5mm}.hd .hd-two{align-items:start}.hd td.tall{height:13mm}.hd .hd-ex td,.hd .hd-ex th{background:#fff}.hd table{border-collapse:separate;border-spacing:0;border-top:.3mm solid #555;border-left:.3mm solid #555}.hd th,.hd td{border-width:0 .3mm .3mm 0}</style></head>
+<body class="hd">
+<nav class="hd-bar" aria-label="유인물 이동"><a href="../signal-chain.html?w=3#slides">3주 수업 슬라이드</a><a href="https://hongyul67-cpu.github.io/links-master/semester/electromechanics.html#w3">17주 작업표</a><a href="../signal-chain.html?w=3#practice">시범·연습</a><a href="m1-plus.html">보충지</a><a href="../signal-chain.html#assignment">파일 과제</a><a href="../index.html">과목 홈</a><button type="button" onclick="print()">A4 인쇄</button></nav>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">전자 기계 이론 · 3주(5~6차시) · 유인물 · 모듈 1 「센서에서 동작까지 신호 사슬 만들기」</p>
+<h1>센서·제어·구동 흐름도</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>오늘 볼 것</b> 슬라이드 3주 「켜진 표시와 움직인 위치」 · 전자칠판 「공압 액추에이터」 · 배우기 Ⅳ-01<br><b>지난주에서 받는 값</b> 2주 파형에서 I0와 Q0가 같은 때, I1은 그보다 늦게 켜졌다는 사실을 씁니다.</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · 분류기 S-2 흐름도(빈칸)와 모형 관찰 두 회차</p>
+<figure style="width:172mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 700 60" role="img" aria-label="에스원에서 상자까지 다섯 상자를 화살표 네 개로 이은 흐름도. 가운데 세 칸이 비어 있다." font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="16" y="14" width="92" height="38" rx="4" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="62" y="38" text-anchor="middle" fill="#111" font-weight="700">S1</text>
+<rect x="162" y="14" width="92" height="38" rx="4" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="178" y="38" text-anchor="middle" fill="#111" font-weight="700">㉠</text>
+<rect x="308" y="14" width="92" height="38" rx="4" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="324" y="38" text-anchor="middle" fill="#111" font-weight="700">㉡</text>
+<rect x="454" y="14" width="92" height="38" rx="4" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="470" y="38" text-anchor="middle" fill="#111" font-weight="700">㉢</text>
+<rect x="600" y="14" width="84" height="38" rx="4" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="642" y="38" text-anchor="middle" fill="#111" font-weight="700">상자</text>
+<path d="M111 33L159 33" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/><text x="135" y="26" text-anchor="middle" fill="#111">①</text>
+<path d="M257 33L305 33" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/><text x="281" y="26" text-anchor="middle" fill="#111">②</text>
+<path d="M403 33L451 33" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/><text x="427" y="26" text-anchor="middle" fill="#111">③</text>
+<path d="M549 33L597 33" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/><text x="573" y="26" text-anchor="middle" fill="#111">④</text></svg></figure><table><thead><tr><th class="c">회차</th><th class="c">I0 켜짐</th><th class="c">Q0 켜짐</th><th class="c">C1이 움직이기 시작</th><th class="c">C1이 앞 끝에 닿고 I1 켜짐</th></tr></thead><tbody><tr><td class="c">2회차</td><td class="c">0.4초</td><td class="c">0.4초</td><td class="c">0.6초</td><td class="c">1.1초</td></tr><tr><td class="c">3회차</td><td class="c">0.5초</td><td class="c">0.5초</td><td class="c">0.8초</td><td class="c">1.4초</td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">1</span>흐름도의 ㉠·㉡·㉢에 알맞은 부품을 그림 안에 쓰세요. (제어기 · C1 · V1) <em class="hd-kind">빈칸</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">2</span>화살표 ①~④를 따라 무엇이 전해지나요? 전기 신호 / 공기 / 미는 힘 가운데 골라 쓰세요. <em class="hd-kind">짝짓기</em></h2>
+<table><thead><tr><th class="c">화살표</th><th class="c">①</th><th class="c">②</th><th class="c">③</th><th class="c">④</th></tr></thead><tbody><tr><th class="c">전해지는 것</th><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">3</span>흐름도에서 공기의 힘이 직선 운동으로 바뀌는 부품에 ○를 하세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q hd-ex"><h2><span class="hd-n">4</span>예제 — 자동문에서 명령과 도착 사이의 시간 구하기 <em class="hd-kind">풀이를 다 보여 줌</em></h2>
+<table style="width:98%"><colgroup><col style="width:30%"><col style="width:14%"><col style="width:56%"></colgroup><thead><tr><th class="c">기록</th><th class="c">값</th><th class="c">풀이</th></tr></thead><tbody><tr><td class="c">열림 명령 Y0 켜짐</td><td class="c">2.0초</td><td class="l">여기서부터 잰다</td></tr><tr><td class="c">문이 다 열림 X1 켜짐</td><td class="c">3.5초</td><td class="l">끝 스위치가 알린 때</td></tr><tr><td class="c">걸린 시간</td><td class="c">1.5초</td><td class="l">3.5 − 2.0 = 1.5. 명령이 켜진 때와 다 열린 때는 다르다</td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>S-2의 2회차에서 명령부터 도착까지 걸린 시간을 구하세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><colgroup><col style="width:18%"><col style="width:18%"><col style="width:40%"><col style="width:24%"></colgroup><thead><tr><th class="c">명령 시각</th><th class="c">도착 시각</th><th class="c">식</th><th class="c">걸린 시간</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>3회차도 구하고, 두 회차 가운데 도착이 더 오래 걸린 회차에 ○를 하세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><colgroup><col style="width:15%"><col style="width:15%"><col style="width:32%"><col style="width:16%"><col style="width:22%"></colgroup><thead><tr><th class="c">명령 시각</th><th class="c">도착 시각</th><th class="c">식</th><th class="c">걸린 시간</th><th class="c">더 오래 걸린 회차</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="c">2회차 · 3회차</td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">7</span>정상 시연(1초 I0=1·Q0=1, 2초 C1 앞 끝 도착·I1=1)을 입력 → 출력 → 운동 → 도착 순으로 시각을 넣어 쓰세요. <em class="hd-kind">혼자 풀기</em></h2>
+<div class="hd-lines"><i></i><i></i></div></section>
+<section class="hd-q"><h2><span class="hd-n">8</span>맞으면 ○, 틀리면 × 하세요. <em class="hd-kind">확인</em></h2>
+<p><span style="display:inline-block;margin-right:6mm">(　　) Q0가 켜진 시각이 곧 실린더가 앞 끝에 닿은 시각이다.</span> <span style="display:inline-block;margin-right:6mm">(　　) 제어기는 V1에 전기 신호로 명령을 보낸다.</span></p></section>
+<footer class="hd-foot"><p><b>파일 과제</b> 7번 답은 파일 과제 2번 「명령과 실제 운동」의 초안입니다.</p>
+<p><b>다음 주(4주)</b> 기록에서 볼 수 없는 칸이 있을 때 어디까지 말할 수 있는지 표시합니다.</p></footer>
+</article>
+</body></html>

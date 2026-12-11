@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모듈 1 보충지 · 신호 사슬 다지기 · 전자 기계 이론</title>
+<link rel="stylesheet" href="https://hongyul67-cpu.github.io/links/handout.css">
+<style>.hd .hd-page>.hd-foot{margin-top:auto}.hd .hd-page>section.hd-q:last-of-type{margin-bottom:3mm}.hd td.l{text-align:left}.hd .hd-ex table{margin-bottom:.5mm}.hd .hd-two{align-items:start}.hd td.tall{height:13mm}.hd .hd-ex td,.hd .hd-ex th{background:#fff}.hd table{border-collapse:separate;border-spacing:0;border-top:.3mm solid #555;border-left:.3mm solid #555}.hd th,.hd td{border-width:0 .3mm .3mm 0}</style></head>
+<body class="hd">
+<nav class="hd-bar" aria-label="유인물 이동"><a href="w01.html">1주 유인물</a><a href="https://hongyul67-cpu.github.io/links-master/semester/electromechanics.html#w1">17주 작업표</a><a href="../signal-chain.html#practice">시범·연습</a><a href="../signal-chain.html#assignment">파일 과제</a><a href="../index.html">과목 홈</a><button type="button" onclick="print()">A4 인쇄</button></nav>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">전자 기계 이론 · 모듈 1 보충지 · 앞 · 쉬운 단계 · 1~5주</p>
+<h1>신호 사슬 다지기 — 앞 · 쉬운 단계</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>언제 쓰나</b> 1~3주 종이에서 부품 묶음이나 순서가 헷갈릴 때<br><b>쓰는 내용</b> 센서는 알리고, 제어기는 명령하고, 구동부는 움직인다.</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · 자동 온도 조절 장치(가상) — 순서대로 이어진 네 칸</p>
+<figure style="width:172mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 700 66" role="img" aria-label="온도 센서, 온도 조절기, 히터, 건조실이 화살표로 이어진 그림" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="10" y="10" width="120" height="42" rx="3" fill="#fff" stroke="#222" stroke-width="1.8"/><text x="70" y="36" text-anchor="middle" fill="#111" font-weight="700">온도 센서</text>
+<rect x="196" y="10" width="120" height="42" rx="3" fill="#fff" stroke="#222" stroke-width="1.8"/><text x="256" y="36" text-anchor="middle" fill="#111" font-weight="700">온도 조절기</text>
+<rect x="382" y="10" width="120" height="42" rx="3" fill="#fff" stroke="#222" stroke-width="1.8"/><text x="442" y="36" text-anchor="middle" fill="#111" font-weight="700">히터</text>
+<rect x="568" y="10" width="120" height="42" rx="3" fill="#fff" stroke="#222" stroke-width="1.8"/><text x="628" y="36" text-anchor="middle" fill="#111" font-weight="700">건조실</text>
+<path d="M133 31L193 31" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M319 31L379 31" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M505 31L565 31" stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)"/></svg></figure><p>건조실이 차가우면 온도 센서가 알리고, 온도 조절기가 히터를 켜라고 명령합니다.</p></section>
+<section class="hd-q"><h2><span class="hd-n">1</span>그림에서 「알리는」 부품에 ○, 「명령하는」 부품에 △, 「열을 내는」 부품에 □를 하세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">2</span>알맞은 말에 ○를 하세요. <em class="hd-kind">표시</em></h2>
+<p>센서는 (신호를 보낸다 · 물건을 민다).　　제어기는 (명령을 낸다 · 열을 낸다).</p></section>
+<section class="hd-q hd-ex"><h2><span class="hd-n">3</span>예제 — 엘리베이터 문 <em class="hd-kind">풀이를 다 보여 줌</em></h2>
+<table><colgroup><col style="width:14%"><col style="width:32%"><col style="width:54%"></colgroup><thead><tr><th class="c">순서</th><th class="c">누가</th><th class="c">무엇을 했나</th></tr></thead><tbody><tr><td class="c">1</td><td class="c">문틈 센서(센서)</td><td class="l">손이 들어온 것을 알렸다</td></tr><tr><td class="c">2</td><td class="c">제어기</td><td class="l">다시 열라고 명령했다</td></tr><tr><td class="c">3</td><td class="c">문 모터(구동부)</td><td class="l">문을 열었다</td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">4</span>자동 손 건조기를 예제처럼 채우세요. <em class="hd-kind">따라 풀기</em></h2>
+<p>카드: 바람을 냈다 · 손이 온 것을 알렸다 · 켜라고 명령했다</p><table><colgroup><col style="width:14%"><col style="width:32%"><col style="width:54%"></colgroup><thead><tr><th class="c">순서</th><th class="c">누가</th><th class="c">무엇을 했나</th></tr></thead><tbody><tr><td class="c">1</td><td class="c">손 감지 센서</td><td class="hd-blank"></td></tr><tr><td class="c">2</td><td class="c">제어기</td><td class="hd-blank"></td></tr><tr><td class="c">3</td><td class="c">팬 모터</td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>자동 물내림 장치를 채우세요: 밸브 · 사람 감지 센서 · 제어기 <em class="hd-kind">따라 풀기</em></h2>
+<table><colgroup><col style="width:14%"><col style="width:32%"><col style="width:54%"></colgroup><thead><tr><th class="c">순서</th><th class="c">누가</th><th class="c">무엇을 했나</th></tr></thead><tbody><tr><td class="c">1</td><td class="hd-blank"></td><td class="l">사람이 떠난 것을 알렸다</td></tr><tr><td class="c">2</td><td class="hd-blank"></td><td class="l">물을 내리라고 명령했다</td></tr><tr><td class="c">3</td><td class="hd-blank"></td><td class="l">물길을 열었다</td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>「입력」과 「출력」 가운데 골라 쓰세요. <em class="hd-kind">빈칸</em></h2>
+<p>센서 → 제어기로 가는 신호 (　　　　)　　제어기 → 밸브로 가는 신호 (　　　　)</p></section>
+<section class="hd-q"><h2><span class="hd-n">7</span>분류기 S-2에서 순서를 맞게 이으세요. 빈칸에 2, 3, 4를 쓰세요. <em class="hd-kind">빈칸</em></h2>
+<table><thead><tr><th class="c">S1이 상자를 감지</th><th class="c">C1이 상자를 민다</th><th class="c">제어기가 명령</th><th class="c">V1이 공기를 바꾼다</th></tr></thead><tbody><tr><td class="c">1</td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">8</span>내 주변의 자동 장치 하나를 골라 세 부품을 쓰세요. <em class="hd-kind">혼자 풀기</em></h2>
+<table><thead><tr><th class="c">장치 이름</th><th class="c">알리는 부품</th><th class="c">명령하는 부품</th><th class="c">움직이는 부품</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<div style="height:3mm;flex:none"></div><footer class="hd-foot"><p><b>파일 과제</b> 이 쪽을 마치면 1주 유인물 1번 표와 과제 1번 「부품 역할과 입력」을 다시 쓸 수 있습니다.</p></footer>
+</article>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">전자 기계 이론 · 모듈 1 보충지 · 뒤 · 심화 · 1~5주</p>
+<h1>신호 사슬 다지기 — 뒤 · 심화</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>언제 쓰나</b> 4~5주 종이를 일찍 끝냈을 때<br><b>쓰는 내용</b> 확인한 사실과 추측을 나누고, 되먹임이 있을 때와 없을 때를 견준다.</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · 분류기 S-2의 네 회차(자동 운전 켜짐) · 시각은 I0가 켜진 때를 0으로 다시 잼</p>
+<table><thead><tr><th class="c">회차</th><th class="c">Q0 켜짐</th><th class="c">V1 표시등</th><th class="c">C1 움직이기 시작</th><th class="c">I1 켜짐</th></tr></thead><tbody><tr><td class="c">5</td><td class="c">0초</td><td class="c">0.1초</td><td class="c">0.2초</td><td class="c">0.7초</td></tr><tr><td class="c">6</td><td class="c">0초</td><td class="c">0.1초</td><td class="c">0.6초</td><td class="c">1.6초</td></tr><tr><td class="c">7</td><td class="c">0초</td><td class="c">0.1초</td><td class="c">0.2초</td><td class="c">안 켜짐 (영상은 앞 끝에 닿음)</td></tr><tr><td class="c">8</td><td class="c">0초</td><td class="c">0.1초</td><td class="c">안 움직임</td><td class="c">안 켜짐</td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">1</span>회차 5와 6에서 C1이 움직인 시간(시작 → 앞 끝)을 구하고 차이를 쓰세요. <em class="hd-kind">계산</em></h2>
+<table><thead><tr><th class="c">회차 5</th><th class="c">회차 6</th><th class="c">차이</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">2</span>회차 7과 8은 둘 다 I1이 안 켜졌습니다. 두 회차에서 다르게 확인된 사실을 쓰세요. <em class="hd-kind">비교</em></h2>
+<table><colgroup><col style="width:16%"><col style="width:46%"><col style="width:38%"></colgroup><thead><tr><th class="c"></th><th class="c">마지막으로 확인된 움직임</th><th class="c">먼저 볼 곳</th></tr></thead><tbody><tr><th class="c">회차 7</th><td class="hd-blank"></td><td class="hd-blank"></td></tr><tr><th class="c">회차 8</th><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">3</span>제어기에 「Q0가 켜지고 2초 안에 I1이 안 켜지면 알람」을 넣었습니다. 알람이 울리는 회차를 모두 쓰고, 안 울리는 회차의 까닭을 쓰세요. <em class="hd-kind">판단</em></h2>
+<div class="hd-lines"><i></i><i></i></div></section>
+<section class="hd-q"><h2><span class="hd-n">4</span>되먹임 S2를 없애고 「Q0가 켜지고 1초 뒤에는 무조건 다음 상자를 보낸다」로 바꾸면 어느 회차에서 문제가 생길까요? 일어날 일도 쓰세요. <em class="hd-kind">판단</em></h2>
+<div class="hd-lines"><i></i><i></i></div></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>S-2에 「C1이 뒤로 다 돌아왔다」를 알리는 센서 S3을 더합니다. S3의 자리, 입력 이름, 화살표를 그림으로 그리세요. <em class="hd-kind">그리기</em></h2>
+<div class="hd-box" style="margin-top:1.5mm;min-height:31mm"></div></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>S3이 있으면 다음 상자를 보내기 전에 무엇을 확인할 수 있나요? <em class="hd-kind">설명</em></h2>
+<div class="hd-lines"><i></i><i></i></div></section>
+<div style="height:3mm;flex:none"></div><footer class="hd-foot"><p><b>파일 과제</b> 2·4번의 설명 방법을 과제 3번 「비교 기록의 마지막 확인 단계」와 5번 「짝의 설명 수정」에 쓰면 근거가 단단해집니다.</p></footer>
+</article>
+</body></html>
