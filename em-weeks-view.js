@@ -23,6 +23,8 @@
     + '#practice .row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.3rem 0}#practice button.ok{background:#e3f4e6;border-color:#2f7d3b;color:#1d5527;opacity:1}'
     + '#practice button.no{background:#fbe7e5;border-color:#b3392f;color:#8a241c;opacity:1}'
     + '@media(max-width:820px){.slide.wk .hd-two{grid-template-columns:1fr!important}.slide.wk figure{width:auto!important}.slide.wk figure svg{display:block;width:100%}}'
+    + '.wk-swipe{display:none}@media screen and (max-width:760px){.slide.wk .wk-swipe{display:block;margin:.2rem 0;font-size:.85rem;color:#4a5f68}'
+    + '.slide.wk figure.wk-wide{overflow-x:auto;padding-bottom:.3rem}.slide.wk figure.wk-wide svg{width:640px;max-width:none}}'
     + '@media print{#practice,.wk-links,.wk-sheets{display:none!important}}';
   document.head.append(css);
 
@@ -35,11 +37,17 @@
       const m = /^url\(#([^)]+)\)$/.exec(e.getAttribute(at)); if (m && own[m[1]]) e.setAttribute(at, 'url(#' + own[m[1]] + ')');
     });
   });
+  /* A4 폭(700칸)으로 그린 그림은 폰 폭에 맞추면 글자가 6px 안팎이 된다 → 폰에서는 640px 로 두고 그림만 옆으로 밀어 본다 */
+  const wideFigs = s => s.querySelectorAll('figure').forEach(f => {
+    const g = f.querySelector('svg'); if (!g || g.viewBox.baseVal.width < 500) return;
+    f.classList.add('wk-wide');
+    const p = document.createElement('p'); p.className = 'wk-swipe'; p.textContent = '↔ 그림을 옆으로 밀어 끝까지 보세요.'; f.before(p);
+  });
   const mk = (week, kind, x) => {
     const s = document.createElement('article'); s.className = 'slide wk'; s.hidden = true;
     const small = document.createElement('small'); small.textContent = x.h.split(' · ')[0] + (kind === 'demo' ? '' : ' · 설명');
     const h = document.createElement('h3'); h.textContent = x.h.split(' · ').slice(1).join(' · ');
-    s.append(small, h); s.insertAdjacentHTML('beforeend', x.html); ownArrows(s); s.dataset.week = week;
+    s.append(small, h); s.insertAdjacentHTML('beforeend', x.html); ownArrows(s); wideFigs(s); s.dataset.week = week;
     return s;
   };
   const orig = Array.from(box.querySelectorAll('article.slide'));
