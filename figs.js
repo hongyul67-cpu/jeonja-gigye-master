@@ -729,7 +729,7 @@ var FIGS = (function () {
     } },
 
   '거리': { topics: ['Ⅱ-06'], cards: ['로프 전동'],
-    cap: '두 축 사이의 거리 — 가까우면 기어, 멀면 벨트 · 체인, 10 m 이상이면 로프',
+    cap: '두 축 사이의 거리 — 거리와 하중, 경로, 전달 원리를 함께 비교한다',
     draw: function () {
       var s = '';
       /* 기어 */
@@ -746,7 +746,7 @@ var FIGS = (function () {
       s += F.path('M48,208 A16,16 0 0 0 48,240', { c: C.orange, w: 2.4 }) + F.path('M440,208 A16,16 0 0 1 440,240', { c: C.orange, w: 2.4 });
       s += pulley(48, 224, 14) + pulley(440, 224, 14);
       s += F.dim(48, 256, 440, 256, '', { c: C.orange });
-      s += t(244, 276, '10 m 이상 먼 거리도 전달', { a: 'm', b: 1, c: C.orange, ans: 1 });
+      s += t(244, 276, '먼 거리의 예 · 10 m', { a: 'm', b: 1, c: C.orange, ans: 1 });
       return F.svg(480, 292, s);
     } },
 
