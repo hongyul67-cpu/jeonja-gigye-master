@@ -845,6 +845,7 @@ function drawChain(){
   $('chainBox').innerHTML=h;
 
   Array.prototype.forEach.call($('chainBox').querySelectorAll('[data-chip]'),function(b){
+    if(b.classList.contains('used') || CH.done){ b.disabled=true; return; }
     b.onclick=function(){ CH.pick=(CH.pick===b.getAttribute('data-chip'))?null:b.getAttribute('data-chip'); drawChain(); };
   });
   Array.prototype.forEach.call($('chainBox').querySelectorAll('[data-slot]'),function(b){
@@ -944,6 +945,7 @@ function drawMatch(){
   $('sheetBox').innerHTML=h;
 
   Array.prototype.forEach.call($('sheetBox').querySelectorAll('[data-chip]'),function(b){
+    if(b.classList.contains('used') || MT.done){ b.disabled=true; return; }
     b.onclick=function(){ MT.pick=(MT.pick===b.getAttribute('data-chip'))?null:b.getAttribute('data-chip'); drawMatch(); };
   });
   Array.prototype.forEach.call($('sheetBox').querySelectorAll('[data-slot]'),function(b){
